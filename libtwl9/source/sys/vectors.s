@@ -2,6 +2,7 @@
 .section .vectors, "ax"
 .arm
 
+#ifdef LIBTWL_BUILD_NO_LIBNDS
     ldr pc, vector_reset
     ldr pc, vector_undefined
     ldr pc, vector_swi
@@ -27,6 +28,7 @@ vector_irq:
     .word   0xFFFF0018
 vector_fiq:
     .word   0xFFFF001C
+#endif
 
 //r0=vector address
 .global sys_vectorSetBase

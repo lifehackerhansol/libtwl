@@ -19,7 +19,7 @@ BINDIRS		:=
 # Defines passed to all files
 # ---------------------------
 
-DEFINES		:= -DLIBTWL_ARM9
+DEFINES		:= -DLIBTWL_ARM9 -DLIBTWL_BUILD_NO_LIBNDS
 
 # Libraries
 # ---------
