@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/card/card.h"
 
 void card_romCpuRead(u32* dst, u32 words)

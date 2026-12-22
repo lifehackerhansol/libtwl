@@ -1,4 +1,5 @@
 #include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/rtos/rtosState.h"
 #include "libtwl/math/mathUtil.h"
 #include "libtwl/rtos/rtosIrq.h"

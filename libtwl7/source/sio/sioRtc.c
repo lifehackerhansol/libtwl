@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/sio/sio.h"
 #include "libtwl/sio/sioRtc.h"
 

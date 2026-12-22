@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/spi/spi.h"
 #include "libtwl/spi/spiCodec.h"
 

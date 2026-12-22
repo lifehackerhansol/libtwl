@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/gfx/gfx3dCmd.h"
 #include "libtwl/sys/sysPower.h"
 #include "libtwl/gfx/gfx3d.h"

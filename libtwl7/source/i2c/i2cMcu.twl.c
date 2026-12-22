@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/i2c/i2c.h"
 #include "libtwl/sys/swi.h"
 #include "libtwl/i2c/i2cMcu.h"

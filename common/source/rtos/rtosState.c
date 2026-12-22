@@ -1,4 +1,4 @@
-#include <nds.h>
+#include <nds/ndstypes.h>
 #include "libtwl/rtos/rtosState.h"
 
 #ifdef LIBTWL_ARM9

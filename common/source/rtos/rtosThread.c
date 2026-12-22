@@ -1,4 +1,5 @@
-#include <nds.h>
+#include <stddef.h>
+#include <nds/ndstypes.h>
 #include "libtwl/rtos/rtosMutex.h"
 #include "libtwl/rtos/rtosIrq.h"
 #include "libtwl/rtos/rtosThread.h"
