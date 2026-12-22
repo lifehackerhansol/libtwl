@@ -1,8 +1,11 @@
-#include <nds.h>
 #include <nds/ndstypes.h>
 #include "libtwl/rtos/rtosState.h"
 #include "libtwl/math/mathUtil.h"
 #include "libtwl/rtos/rtosIrq.h"
+
+#ifdef LIBTWL_ARM9
+#include "libtwl/sys/vectors.h"
+#endif
 
 #ifdef LIBTWL_ARM7
 
@@ -39,8 +42,8 @@ void rtos_initIrq(void)
     gRtosState.irqDepth = 0;
 
 #ifdef LIBTWL_ARM9
-    ((vu32*)&SystemVectors)[5] = (u32)&rtos_irqVector;
-    setVectorBase(0);
+    ((vu32*)&sys_vectors)[5] = (u32)&rtos_irqVector;
+    sys_vectorSetBase(0);
 #endif
 #ifdef LIBTWL_ARM7
     BIOS_IRQ_HANDLER = (u32)&rtos_irqVector;
